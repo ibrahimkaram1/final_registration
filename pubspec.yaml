@@ -1,0 +1,43 @@
+name: final_registration
+description: "A new Flutter project."
+
+publish_to: 'none' 
+
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.1
+
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_fonts: ^6.1.0
+  smooth_page_indicator: ^1.1.0
+  pin_code_fields: ^8.0.1
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+flutter:
+  assets:
+    - assets/1.jpg
+    - assets/2.jpg
+    - assets/3.jpg
+    - assets/4.jpg
+    - assets/5.png
+    - assets/0.png
+    - assets/6.WEBP 
+    - assets/13.WEBP 
+    - assets/7.jpg
+    - assets/8.jpg
+    - assets/12.png
+    - assets/10.jpg
+    - assets/11.jpg
+ 
+  uses-material-design: true
